@@ -1,13 +1,30 @@
 # Releases
 ## Geplant
 ### 0.0.0.6
-* Datenbankeinstellungen über die Anwendung konfigurierbar [SUMMMITLOG-13]
-* Automatischer Start der DB, wenn noch nicht gestartet, mit der Anwendung [SUMMITLOG-14]
-* Kommt keine Datenbankverbindung zustande soll der DB Einstellungsdialog angezeigt werden. Es kann anschließend versucht werden erneut eine Verbindung aufzubeuen oder die Anwendung zu schließen. [SUMMITLOG-39]
-* Es lassen sich eine Schwierigkeitsgradskala als Standard definieren. Diese wird beim Anlegen einer Variation vorausgewählt. [SUMMITLOG-34]
-* Doppelklick auf ein Listenelement öffnet die Bearbeitungsansicht. [SUMMITLOG-31]
+* SUMMITLOG-13 - Datenbankeinstellungen über die Anwendung konfigurierbar.
+* SUMMITLOG-14 - Automatischer Start der DB, wenn noch nicht gestartet, mit der Anwendung.
+* SUMMITLOG-39 - Kommt keine Datenbankverbindung zustande soll der DB Einstellungsdialog angezeigt werden. Es kann anschließend versucht werden erneut eine Verbindung aufzubeuen oder die Anwendung zu schließen.
+* SUMMITLOG-34 - Eine Schwierigkeitsgradskala kann in der Verwaltungsansicht als Standard definiert werden. Diese wird beim Anlegen einer Variation vorausgewählt.
+* SUMMITLOG-31 - Doppelklick auf ein Listenelement öffnet die Bearbeitungsansicht.
 
 ***
 ## Verfügbar
 ### 0.0.0.5
+* SUMMITLOG-12 - Startbildschirm eingeführt.
+* SUMMITLOG-19 - Es kann eine Gipfelnummer zum Gipfel hinterlegt werden.
+* SUMMITLOG-20 - Es kann eine Bewertung zum Gipfel hinterlegt werden.
+* SUMMITLOG-21 - Es kann eine Bewertung zum Weg hinterlegt werden.
+* SUMMITLOG-27 - In Dialogfenstern steht der Fokus auf dem ersten Eingabefeld
+* SUMMITLOG-28 - Neu erstellte Elemente werden automatisch ausgewählt
+* SUMMITLOG-33 - Ist nur eine Variation zu einer Route vorhanden, werden automatisch die Logeinträge zur Variation gezeigt.
+* SUMMITLOG-37 - Dialogfenster lassen sich mittels ENTER bestätigen und mittels ESC abbrechen.
+
 ### 0.0.0.4
+* SUMMITLOG-11 - Anzeige des Schwierigkeitsgrades an der Variation
+* SUMMITLOG-16 - Schwierigkeitsgrade bearbeiten
+* SUMMITLOG-17 - Variation bearbeiten
+* SUMMITLOG-18 - Logeintrag bearbeiten
+* SUMMITLOG-23 - Schwierigkeitagradverwaltung: falsche Daten bei Abbruch der Level Bearbeitung
+* SUMMITLOG-24 - log input view: memo unter datum
+* SUMMITLOG-25 - logeintrag memo optional
+* SUMMITLOG-26 - variante crud: name optional
