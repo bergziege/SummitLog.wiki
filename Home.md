@@ -11,6 +11,11 @@ Liste der noch nicht in Releases eingeteilten, offenen Punkte.
 * SUMMITLOG-6 - Report: Anzahl Begehungen pro Land
 * SUMMITLOG-5 - Report: Anzahl Begehungen insgesamt
 
+Noch in der Konzeption:
+* SUMMITLOG-32 - Autocomplete für Namensfelder
+* SUMMITLOG-30 - konzept für kategorisierungen
+* SUMMITLOG-15 - DB optional mit Programm schließen
+
 # Releases
 ## Geplant
 ### 0.0.0.6
