@@ -1,3 +1,16 @@
+# Offene Punkte
+Liste der noch nicht in Releases eingeteilten, offenen Punkte.
+
+* SUMMITLOG-38 - Begehungsarten bei Logeinträgen
+* SUMMITLOG-36 - [code] string.isnullorwhitespace durch extension ersetzen
+* SUMMITLOG-35 - Report/Bearbeiten - Matrix der Schwierigkeitsgrade und Punktezahlen
+* SUMMITLOG-29 - markierung der pflichtfeder in dialogen
+* SUMMITLOG-9 - Report: Anzahl Begehungen der Routen am Gipfel
+* SUMMITLOG-8 - Report: Anzahl Begehungen pro Gipfel
+* SUMMITLOG-7 - Report: Anzahl Begehungen pro Gebiet
+* SUMMITLOG-6 - Report: Anzahl Begehungen pro Land
+* SUMMITLOG-5 - Report: Anzahl Begehungen insgesamt
+
 # Releases
 ## Geplant
 ### 0.0.0.6
