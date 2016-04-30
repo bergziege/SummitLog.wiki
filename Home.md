@@ -18,15 +18,17 @@ Noch in der Konzeption:
 
 # Releases
 ## Geplant
-### 0.0.0.6
-* [x] SUMMITLOG-13 - Datenbankeinstellungen über die Anwendung konfigurierbar.
-* [x] SUMMITLOG-14 - Automatischer Start der DB, wenn noch nicht gestartet, mit der Anwendung.
-* [x] SUMMITLOG-39 - Kommt keine Datenbankverbindung zustande soll der DB Einstellungsdialog angezeigt werden. Es kann anschließend versucht werden erneut eine Verbindung aufzubauen oder die Anwendung zu schließen.
-* [x] SUMMITLOG-34 - Eine Schwierigkeitsgradskala kann in der Verwaltungsansicht als Standard definiert werden. Diese wird beim Anlegen einer Variation vorausgewählt.
-* [x] SUMMITLOG-31 - Doppelklick auf ein Listenelement öffnet die Bearbeitungsansicht.
 
 ***
 ## Verfügbar
+
+### 0.0.0.6
+* SUMMITLOG-13 - Datenbankeinstellungen über die Anwendung konfigurierbar.
+* SUMMITLOG-14 - Automatischer Start der DB, wenn noch nicht gestartet, mit der Anwendung.
+* SUMMITLOG-39 - Kommt keine Datenbankverbindung zustande soll der DB Einstellungsdialog angezeigt werden. Es kann anschließend versucht werden erneut eine Verbindung aufzubauen oder die Anwendung zu schließen.
+* SUMMITLOG-34 - Eine Schwierigkeitsgradskala kann in der Verwaltungsansicht als Standard definiert werden. Diese wird beim Anlegen einer Variation vorausgewählt.
+* SUMMITLOG-31 - Doppelklick auf ein Listenelement öffnet die Bearbeitungsansicht.
+
 ### 0.0.0.5
 * SUMMITLOG-12 - Startbildschirm eingeführt.
 * SUMMITLOG-19 - Es kann eine Gipfelnummer zum Gipfel hinterlegt werden.
