@@ -4,10 +4,10 @@ Liste der noch nicht in Releases eingeteilten, offenen Punkte.
 * SUMMITLOG-36 - [code] string.isnullorwhitespace durch extension ersetzen
 * SUMMITLOG-35 - Report/Bearbeiten - Matrix der Schwierigkeitsgrade und Punktezahlen
 * SUMMITLOG-29 - markierung der pflichtfeder in dialogen
+* SUMMITLOG-43 - Feld für Gipfelhöhe
 
 Noch in der Konzeption:
 * SUMMITLOG-32 - Autocomplete für Namensfelder
-* SUMMITLOG-30 - konzept für kategorisierungen
 * SUMMITLOG-15 - DB optional mit Programm schließen
 
 # Releases
