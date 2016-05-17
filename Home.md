@@ -12,8 +12,8 @@ Noch in der Konzeption:
 
 # Releases
 ## Geplant 1
-* [ ] SUMMITLOG-42 - Gipfelbewertung als separate Spalte vor den Namen
-* [ ] SUMMITLOG-40 - Großschreibung von 3* Gipfeln
+* [x] SUMMITLOG-42 - Gipfelbewertung als separate Spalte vor den Namen
+* [x] SUMMITLOG-40 - Großschreibung von 3* Gipfeln
 * [ ] SUMMITLOG-41 - Kategorien für Gipfel und Wege
 * [ ] SUMMITLOG-38 - Begehungsarten
 
