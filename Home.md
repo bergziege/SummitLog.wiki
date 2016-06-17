@@ -12,17 +12,17 @@ Noch in der Konzeption:
 
 # Releases
 ## Geplant 1
-* [x] SUMMITLOG-42 - Gipfelbewertung als separate Spalte vor den Namen
-* [x] SUMMITLOG-40 - Großschreibung von 3* Gipfeln
-* [ ] SUMMITLOG-41 - Kategorien für Gipfel und Wege
-* [ ] SUMMITLOG-38 - Begehungsarten
+- [x] SUMMITLOG-42 - Gipfelbewertung als separate Spalte vor den Namen
+- [x] SUMMITLOG-40 - Großschreibung von 3* Gipfeln
+- [ ] SUMMITLOG-41 - Kategorien für Gipfel und Wege
+- [ ] SUMMITLOG-38 - Begehungsarten
 
 ## Geplant 2
-* [ ] SUMMITLOG-9 - Report: Anzahl Begehungen der Routen am Gipfel
-* [ ] SUMMITLOG-8 - Report: Anzahl Begehungen pro Gipfel
-* [ ] SUMMITLOG-7 - Report: Anzahl Begehungen pro Gebiet
-* [ ] SUMMITLOG-6 - Report: Anzahl Begehungen pro Land
-* [ ] SUMMITLOG-5 - Report: Anzahl Begehungen insgesamt
+- [ ] SUMMITLOG-9 - Report: Anzahl Begehungen der Routen am Gipfel
+- [ ] SUMMITLOG-8 - Report: Anzahl Begehungen pro Gipfel
+- [ ] SUMMITLOG-7 - Report: Anzahl Begehungen pro Gebiet
+- [ ] SUMMITLOG-6 - Report: Anzahl Begehungen pro Land
+- [ ] SUMMITLOG-5 - Report: Anzahl Begehungen insgesamt
 
 ***
 ## Verfügbar
